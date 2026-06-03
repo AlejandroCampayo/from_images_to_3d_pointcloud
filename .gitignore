@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# generated artefacts (regenerated from the images)
+features/
+runs/
+
+# the dataset lives as data/box.zip in the repo; ignore the unzipped copy
+data/box

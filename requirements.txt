@@ -1,0 +1,7 @@
+numpy
+scipy
+opencv-python
+open3d
+matplotlib
+plotly
+pillow
